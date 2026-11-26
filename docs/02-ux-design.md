@@ -210,6 +210,53 @@ flowchart TD
     H --> I[Finalizar flujo]
 ```
 
+### 10.2. Solicitud de cita
+
+**Objetivo:** Permitir que los visitantes completen una solicitud para coordinar una cita con el negocio.
+
+**Actor principal:** Visitante o potencial cliente.
+
+**Flujo principal:**
+
+1. El visitante ingresa a la pagina web.
+2. Accede a la seccion de cotizaciones o citas.
+3. Selecciona la opcion para solicitar una cita.
+4. El sistema presenta el formulario correspondiente.
+5. El visitante completa sus datos de contacto.
+6. Selecciona una fecha y horario de preferencia.
+7. Introduce informacion adicional si es necesario.
+8. Envia el formulario.
+9. El sistema valida los datos introducidos.
+10. Si la informacion es valida, muestra una confirmacion demostrativa.
+11. El flujo finaliza.
+
+**Flujo alternativo:**
+
+- Si existen campos obligatorios vacios, el sistema indica cuales deben completarse.
+- Si la fecha o los datos introducidos no cumplen las validaciones, se muestra un mensaje de error.
+- El visitante puede corregir la informacion y volver a intentar el envio.
+
+**Resultado esperado:**
+
+El visitante completa el formulario y recibe una confirmacion visual de que su solicitud fue registrada en la demostracion frontend.
+
+**Restriccion:** La solicitud no sera enviada realmente al negocio ni se verificara la disponibilidad de horarios durante esta primera etapa.
+
+#### Representacion del flujo
+
+```mermaid
+flowchart TD
+    A[Ingresar a la pagina web] --> B[Acceder a Cotizaciones]
+    B --> C[Seleccionar Solicitar cita]
+    C --> D[Visualizar formulario]
+    D --> E[Completar datos y preferencia de horario]
+    E --> F[Enviar formulario]
+    F --> G{¿Datos validos?}
+    G -->|No| H[Mostrar errores]
+    H --> E
+    G -->|Si| I[Mostrar confirmacion]
+    I --> J[Finalizar flujo]
+```
 
 
 **EL RINCON DEL MUEBLE**
