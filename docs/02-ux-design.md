@@ -257,6 +257,54 @@ flowchart TD
     G -->|Si| I[Mostrar confirmacion]
     I --> J[Finalizar flujo]
 ```
+### 10.3. Exploracion de proyectos
+
+**Objetivo:** Permitir que los visitantes exploren los proyectos realizados por el negocio y consulten informacion sobre cada trabajo.
+
+**Actor principal:** Visitante o potencial cliente.
+
+**Flujo principal:**
+
+1. El visitante ingresa a la pagina web.
+2. Accede a la seccion de proyectos.
+3. El sistema muestra la galeria de trabajos realizados.
+4. El visitante visualiza las categorias disponibles.
+5. Selecciona una categoria de su interes.
+6. El sistema muestra los proyectos correspondientes.
+7. El visitante selecciona un proyecto.
+8. El sistema presenta los detalles y fotografias del proyecto.
+9. El visitante puede regresar a la galeria y explorar otros trabajos.
+10. El flujo finaliza.
+
+**Flujo alternativo:**
+
+- Si una categoria no contiene proyectos, el sistema muestra un mensaje indicando que no hay trabajos disponibles.
+- Si no existen proyectos registrados, se muestra un mensaje informativo.
+- El visitante puede regresar a la galeria y seleccionar otra categoria.
+
+**Resultado esperado:**
+
+El visitante puede navegar por las categorias, visualizar los proyectos y consultar sus detalles de manera organizada.
+
+**Restriccion:** Los proyectos y sus fotografias se mostraran utilizando contenido de demostracion durante esta primera etapa frontend.
+
+#### Representacion del flujo
+
+```mermaid
+flowchart TD
+    A[Ingresar a la pagina web] --> B[Acceder a Proyectos]
+    B --> C[Visualizar galeria]
+    C --> D[Seleccionar categoria]
+    D --> E{¿Hay proyectos disponibles?}
+    E -->|No| F[Mostrar mensaje informativo]
+    F --> C
+    E -->|Si| G[Mostrar proyectos]
+    G --> H[Seleccionar proyecto]
+    H --> I[Visualizar detalles y fotografias]
+    I --> J{¿Explorar otro proyecto?}
+    J -->|Si| C
+    J -->|No| K[Finalizar flujo]
+```
 
 
 **EL RINCON DEL MUEBLE**
