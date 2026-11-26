@@ -400,6 +400,49 @@ flowchart TD
     I -->|No| J[Cerrar asistente]
     J --> K[Finalizar flujo]
 ```
+### 10.6. Administracion del contenido
+
+**Objetivo:** Definir el proceso mediante el cual el administrador accedera al panel administrativo y gestionara el contenido de la plataforma.
+
+**Actor principal:** Administrador.
+
+**Flujo principal:**
+
+1. El administrador accede a la ruta `/admin/`.
+2. El sistema muestra la interfaz de inicio de sesion.
+3. El administrador introduce sus datos de acceso.
+4. Selecciona la opcion para iniciar sesion.
+5. La interfaz realiza una validacion demostrativa.
+6. Si los datos son validos dentro de la demostracion, muestra el dashboard.
+7. El administrador selecciona el modulo que desea gestionar.
+8. El sistema muestra la interfaz correspondiente.
+9. El administrador realiza una accion de gestion sobre el contenido.
+10. La interfaz muestra el resultado de la accion.
+11. El administrador puede regresar al dashboard o seleccionar otro modulo.
+
+**Flujo alternativo:**
+
+- Si los campos de acceso estan vacios, la interfaz muestra mensajes de validacion.
+- Si los datos no coinciden con las credenciales demostrativas, se muestra un mensaje de acceso no valido.
+- Si un modulo no contiene informacion, se muestra un estado vacio.
+- El administrador puede regresar al dashboard sin realizar cambios.
+
+**Modulos disponibles:**
+
+- Gestion de proyectos.
+- Gestion de servicios.
+- Gestion del catalogo.
+- Gestion de contenido general.
+- Gestion de fotografias.
+
+**Resultado esperado:**
+
+El administrador puede recorrer las diferentes secciones del panel y demostrar las operaciones de gestion de contenido mediante las interacciones frontend.
+
+**Restriccion:** El inicio de sesion y las operaciones administrativas seran demostrativos. No existira autenticacion real ni almacenamiento permanente de los cambios.
+
+#### Representacion del flujo
+
 
 **EL RINCON DEL MUEBLE**
 
