@@ -1,0 +1,168 @@
+# 🪑 EL RINCON DEL MUEBLE
+
+### DOCUMENTACION DEL PROYECTO
+
+> **Documento:** Diseño de experiencia de usuario (UX)
+> **Proyecto:** El Rincon del Mueble
+> **Version:** 1.0
+> **Estado:** En planificacion
+
+---
+
+## 📌 01. INTRODUCCION
+
+Este documento establece la estructura de navegacion y organizacion de la plataforma web comercial El Rincon del Mueble.
+
+Su proposito es definir como estara organizado el contenido, como podran navegar los visitantes y como se relacionaran las diferentes secciones de la plataforma.
+
+## 🎯 02. OBJETIVO UX
+
+Diseñar una experiencia de usuario sencilla, intuitiva y organizada que permita a los visitantes encontrar informacion, explorar proyectos y conocer los servicios del negocio sin dificultades.
+
+Tambien se busca proporcionar una estructura independiente para la administracion del contenido de la plataforma.
+
+## 👥 03. PERFILES DE USUARIO
+
+### 3.1. Visitante
+
+Persona interesada en conocer el negocio, explorar sus proyectos, consultar el catalogo y solicitar informacion.
+
+**Necesidades:**
+
+- Conocer el negocio.
+- Consultar los servicios disponibles.
+- Visualizar proyectos realizados.
+- Explorar el catalogo.
+- Solicitar cotizaciones o citas.
+- Encontrar informacion de contacto.
+
+### 3.2. Administrador
+
+Persona encargada de gestionar y actualizar el contenido presentado en la pagina web.
+
+**Necesidades:**
+
+- Acceder al panel administrativo.
+- Visualizar un resumen general.
+- Gestionar proyectos.
+- Gestionar servicios y catalogo.
+- Actualizar informacion del sitio.
+- Gestionar fotografias.
+
+## 🗂️ 04. ARQUITECTURA DE INFORMACION
+
+La plataforma estara dividida en dos interfaces independientes.
+
+### 4.1. Pagina publica
+
+| Seccion           | Funcion                                                   |
+| ----------------- | --------------------------------------------------------- |
+| Inicio            | Presentar el negocio y destacar su contenido principal.   |
+| Nosotros          | Mostrar informacion e identidad del negocio.              |
+| Servicios         | Presentar los servicios ofrecidos.                        |
+| Proyectos         | Exhibir trabajos realizados por categorias.               |
+| Catalogo          | Mostrar muebles y diseños disponibles.                    |
+| Cotizaciones      | Facilitar solicitudes de cotizacion y citas.              |
+| Contacto          | Mostrar informacion de contacto y redes sociales.         |
+| Asistente virtual | Orientar a los visitantes mediante respuestas frecuentes. |
+
+### 4.2. Panel administrativo
+
+**Ruta de acceso:** `/admin/`
+
+| Seccion          | Funcion                                             |
+| ---------------- | --------------------------------------------------- |
+| Inicio de sesion | Presentar la interfaz de acceso administrativo.     |
+| Dashboard        | Mostrar un resumen general de la administracion.    |
+| Proyectos        | Gestionar los proyectos publicados.                 |
+| Servicios        | Gestionar los servicios presentados.                |
+| Catalogo         | Gestionar los elementos del catalogo.               |
+| Contenido        | Actualizar la informacion general del sitio.        |
+| Fotografias      | Gestionar las imagenes utilizadas en la plataforma. |
+
+## 🧭 05. NAVEGACION
+
+### 5.1. Navegacion publica
+
+- El logotipo permitira regresar a la pagina de inicio.
+- El menu principal facilitara el acceso a las secciones publicas.
+- Los proyectos permitiran explorar los trabajos organizados por categorias.
+- Los botones de cotizacion facilitaran el acceso a los formularios.
+- La seccion de contacto permitira consultar los medios de comunicacion disponibles.
+- El asistente virtual estara disponible mediante un boton flotante.
+
+### 5.2. Navegacion administrativa
+
+- El panel administrativo tendra una estructura de navegacion independiente.
+- El dashboard sera la pantalla principal despues del acceso visual.
+- Cada modulo permitira acceder a su respectiva gestion.
+- Se incluira una opcion para regresar a la pagina publica.
+
+## 🔀 06. ESTRUCTURA GENERAL DEL SITIO
+
+```text
+EL RINCON DEL MUEBLE
+│
+├── PAGINA PUBLICA
+│   │
+│   ├── Inicio
+│   ├── Nosotros
+│   ├── Servicios
+│   ├── Proyectos
+│   ├── Catalogo
+│   ├── Cotizaciones
+│   ├── Contacto
+│   └── Asistente virtual
+│
+└── PANEL ADMINISTRATIVO
+    │
+    └── /admin/
+        │
+        ├── Inicio de sesion
+        ├── Dashboard
+        ├── Proyectos
+        ├── Servicios
+        ├── Catalogo
+        ├── Contenido
+        └── Fotografias
+```
+
+## 📱 07. EXPERIENCIA MULTIDISPOSITIVO
+
+La plataforma debera ofrecer una experiencia de navegacion adaptable a diferentes dispositivos:
+
+- Computadoras de escritorio.
+- Computadoras portatiles.
+- Tablets.
+- Telefonos moviles.
+
+La organizacion del contenido y los elementos de navegacion deberan ajustarse al tamaño de cada pantalla.
+
+## 📝 08. CONSIDERACIONES UX
+
+- Mantener una estructura de navegacion clara.
+- Evitar menus innecesariamente complejos.
+- Facilitar el acceso a las acciones principales.
+- Organizar los contenidos por secciones.
+- Mantener separadas la pagina publica y la administracion.
+- Proporcionar indicaciones claras en los formularios.
+- Mantener una experiencia coherente en todos los dispositivos.
+
+## 🔗 09. RELACION CON EL DESARROLLO
+
+Esta estructura servira como referencia para:
+
+- Elaborar los flujos de navegacion.
+- Diseñar los wireframes.
+- Preparar los mockups en Figma.
+- Organizar las paginas y componentes frontend.
+- Definir la navegacion entre las diferentes interfaces.
+
+---
+
+
+
+**EL RINCON DEL MUEBLE**
+
+*Una experiencia digital organizada y centrada en el usuario.*
+
