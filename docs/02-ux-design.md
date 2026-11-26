@@ -306,6 +306,53 @@ flowchart TD
     J -->|No| K[Finalizar flujo]
 ```
 
+### 10.4. Consulta de servicios
+
+**Objetivo:** Permitir que los visitantes consulten los servicios ofrecidos por el negocio y visualicen informacion sobre cada uno.
+
+**Actor principal:** Visitante o potencial cliente.
+
+**Flujo principal:**
+
+1. El visitante ingresa a la pagina web.
+2. Accede a la seccion de servicios.
+3. El sistema muestra los servicios disponibles.
+4. El visitante explora las opciones presentadas.
+5. Selecciona un servicio de su interes.
+6. El sistema muestra la descripcion y las fotografias relacionadas con el servicio.
+7. El visitante revisa la informacion.
+8. Puede acceder a la seccion de cotizaciones si desea solicitar informacion sobre el servicio.
+9. El flujo finaliza.
+
+**Flujo alternativo:**
+
+- Si no existen servicios registrados, el sistema muestra un mensaje informativo.
+- Si un servicio no contiene fotografias, se muestra su informacion sin imagenes.
+- El visitante puede regresar al listado y consultar otro servicio.
+
+**Resultado esperado:**
+
+El visitante puede explorar los servicios y consultar sus caracteristicas de manera clara y organizada.
+
+**Restriccion:** La informacion y las fotografias se mostraran utilizando contenido de demostracion durante esta primera etapa frontend.
+
+#### Representacion del flujo
+
+```mermaid
+flowchart TD
+    A[Ingresar a la pagina web] --> B[Acceder a Servicios]
+    B --> C[Visualizar servicios disponibles]
+    C --> D{¿Hay servicios disponibles?}
+    D -->|No| E[Mostrar mensaje informativo]
+    E --> C
+    D -->|Si| F[Seleccionar un servicio]
+    F --> G[Visualizar descripcion y fotografias]
+    G --> H{¿Desea solicitar informacion?}
+    H -->|Si| I[Acceder a Cotizaciones]
+    H -->|No| J[Finalizar flujo]
+    I --> J
+```
+
 
 **EL RINCON DEL MUEBLE**
 
