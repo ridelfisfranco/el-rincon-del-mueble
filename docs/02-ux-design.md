@@ -160,6 +160,56 @@ Esta estructura servira como referencia para:
 
 ---
 
+## 🔀 10. FLUJOS DE USUARIO
+
+Los flujos de usuario representan los pasos que debe seguir una persona para realizar determinadas acciones dentro de la plataforma.
+
+Su objetivo es organizar la navegacion, identificar posibles decisiones y definir como debe responder la interfaz ante cada situacion.
+
+### 10.1. Solicitud de cotizacion
+
+**Objetivo:** Permitir que los visitantes puedan completar una solicitud de cotizacion mediante un formulario.
+
+**Actor principal:** Visitante o potencial cliente.
+
+**Flujo principal:**
+
+1. El visitante ingresa a la pagina web.
+2. Accede a la seccion de cotizaciones.
+3. El sistema presenta el formulario de solicitud.
+4. El visitante completa los campos requeridos.
+5. El visitante selecciona la opcion para enviar la solicitud.
+6. El sistema valida la informacion introducida.
+7. Si los datos son validos, la interfaz muestra una confirmacion demostrativa.
+8. El flujo finaliza.
+
+**Flujo alternativo:**
+
+- Si existen campos obligatorios vacios, el sistema indica cuales deben completarse.
+- Si algun dato no cumple con el formato esperado, el sistema muestra un mensaje de validacion.
+- El visitante puede corregir la informacion y volver a intentar el envio.
+
+**Resultado esperado:**
+
+El visitante completa correctamente el formulario y recibe una confirmacion visual de que su solicitud fue registrada en la demostracion frontend.
+
+**Restriccion:** Durante esta primera etapa, la solicitud no se almacenara en una base de datos ni sera enviada realmente al negocio.
+
+#### Representacion del flujo
+
+```mermaid
+flowchart TD
+    A[Ingresar a la pagina web] --> B[Acceder a Cotizaciones]
+    B --> C[Visualizar formulario]
+    C --> D[Completar informacion]
+    D --> E[Enviar formulario]
+    E --> F{¿Datos validos?}
+    F -->|No| G[Mostrar errores]
+    G --> D
+    F -->|Si| H[Mostrar confirmacion]
+    H --> I[Finalizar flujo]
+```
+
 
 
 **EL RINCON DEL MUEBLE**
