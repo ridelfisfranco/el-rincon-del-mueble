@@ -353,6 +353,53 @@ flowchart TD
     I --> J
 ```
 
+### 10.5. Uso del asistente virtual
+
+**Objetivo:** Permitir que los visitantes consulten informacion sobre el negocio, sus servicios y otras secciones de la plataforma mediante un asistente virtual.
+
+**Actor principal:** Visitante o potencial cliente.
+
+**Flujo principal:**
+
+1. El visitante ingresa a la pagina web.
+2. Visualiza el boton flotante del asistente virtual.
+3. Selecciona el boton para abrir el chatbot.
+4. El sistema muestra la ventana de conversacion.
+5. El visitante selecciona una consulta sugerida o escribe una pregunta.
+6. El sistema analiza la consulta mediante las respuestas previamente definidas.
+7. El asistente muestra una respuesta relacionada con la pregunta.
+8. El visitante puede realizar otra consulta o cerrar la ventana.
+9. El flujo finaliza.
+
+**Flujo alternativo:**
+
+- Si la consulta no coincide con las respuestas disponibles, el asistente muestra un mensaje indicando que no puede responderla.
+- El visitante puede seleccionar una consulta sugerida o intentar formular otra pregunta.
+- Si el visitante cierra la ventana, puede volver a abrirla mediante el boton flotante.
+
+**Resultado esperado:**
+
+El visitante puede utilizar el asistente virtual para encontrar informacion y recibir orientacion sobre el contenido de la plataforma.
+
+**Restriccion:** Durante esta primera etapa, el asistente funcionara mediante respuestas previamente definidas. No tendra integracion real con inteligencia artificial.
+
+#### Representacion del flujo
+
+```mermaid
+flowchart TD
+    A[Ingresar a la pagina web] --> B[Visualizar boton flotante]
+    B --> C[Abrir asistente virtual]
+    C --> D[Mostrar ventana de conversacion]
+    D --> E[Escribir pregunta o seleccionar sugerencia]
+    E --> F{¿Existe una respuesta disponible?}
+    F -->|Si| G[Mostrar respuesta]
+    F -->|No| H[Mostrar mensaje alternativo]
+    G --> I{¿Realizar otra consulta?}
+    H --> I
+    I -->|Si| E
+    I -->|No| J[Cerrar asistente]
+    J --> K[Finalizar flujo]
+```
 
 **EL RINCON DEL MUEBLE**
 
